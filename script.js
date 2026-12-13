@@ -11,7 +11,22 @@
        allow read, write: if col in ['members','bucket','plans','todos','ideas','memories','activities'];
      } } }
    ===================================================================== */
-const FIREBASE_CONFIG = null;
+const FIREBASE_CONFIG = {
+
+  apiKey: "AIzaSyBOPZFq-O-BMA_356MaqpXNvVaTip7L1Hs",
+
+  authDomain: "bucket-71a95.firebaseapp.com",
+
+  projectId: "bucket-71a95",
+
+  storageBucket: "bucket-71a95.firebasestorage.app",
+
+  messagingSenderId: "338833016861",
+
+  appId: "1:338833016861:web:7f0cc5af56943cea6f9ef4"
+
+};
+
 /* Beispiel:
 const FIREBASE_CONFIG = {
   apiKey: "...", authDomain: "...firebaseapp.com", projectId: "...",
